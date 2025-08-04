@@ -1,0 +1,37 @@
+// ALGORITHM Name
+ALGORITHM calculs
+VAR
+    c : charcter;
+    length : integer;
+    number_w : integer;
+    number_vowels : integer;
+BEGIN
+    c := "";
+    number_vowels := 0;
+    number_w := 1;
+    length := 0;
+
+    // Reading the set of chars
+    while(c <> ".") {
+        write("enter a char ");
+        read(c);
+        
+        if(c <> " " and c <> ".") then
+            length := length + 1;
+        ENDif
+        
+        if(c = " ") then
+            number_w := number_w + 1;
+        ENDif
+
+        
+        if(c = "a" or c = "e" or c = "i" or c = "o" or c = "u") then
+            number_vowels := number_vowels + 1;
+        ENDif
+    }
+
+    //results
+    write("Number of characters: ", length);
+    write("Number of words: ", number_w);
+    write("Number of vowels: ", number_vowels);
+END
